@@ -15,7 +15,7 @@ SRC = HERE / "entry.png"
 
 
 def main() -> None:
-    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "out"))
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
     dst = out_dir / "entry.png"
     shutil.copyfile(SRC, dst)
